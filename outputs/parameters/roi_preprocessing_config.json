@@ -1,0 +1,14 @@
+{
+  "raw_resolution_px": [
+    1228,
+    922
+  ],
+  "standardized_roi_x": 214,
+  "standardized_roi_y": 250,
+  "standardized_roi_width": 810,
+  "standardized_roi_height": 650,
+  "grading_applied": false,
+  "median_filter_applied": false,
+  "output_format": "lossless_png",
+  "total_processed_images": 130
+}

@@ -1,0 +1,10 @@
+feature,shapiro_W,shapiro_p,normal_ok_005,levene_F,levene_p,equal_var_ok_005
+delta_E,0.9476,7.4e-05,False,11.8722,0.0,False
+delta_L,0.9811,0.06685,True,2.3289,0.046413,False
+delta_b,0.9574,0.000441,False,11.9157,0.0,False
+hsv_S_pct,0.9739,0.012912,False,16.133,0.0,False
+glcm_contrast,0.9181,1e-06,False,9.4538,0.0,False
+glcm_homogeneity,0.9684,0.00397,False,21.0497,0.0,False
+glcm_energy,0.96,0.000726,False,24.6335,0.0,False
+lbp_entropy,0.9632,0.001352,False,34.2795,0.0,False
+canny_edge_pct,0.9489,9.3e-05,False,13.351,0.0,False

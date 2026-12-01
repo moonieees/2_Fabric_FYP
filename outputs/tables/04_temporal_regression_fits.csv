@@ -1,0 +1,17 @@
+metric,fabric,setting,amplitude_a,rate_k_per_day,baseline_c,R_squared
+delta_E,Cotton,Indoor,0.534,0.182,0.6353,0.0517
+delta_E,Cotton,Outdoor,200.0,0.004,-0.5742,0.9366
+delta_E,Polyester,Indoor,0.4134,0.2966,0.67,0.0152
+delta_E,Polyester,Outdoor,200.0,0.0035,-0.3285,0.922
+delta_b,Cotton,Indoor,200.0,0.0003,-0.9683,0.3873
+delta_b,Cotton,Outdoor,200.0,0.0042,-1.2038,0.9396
+delta_b,Polyester,Indoor,0.4551,0.1791,-0.3775,0.0216
+delta_b,Polyester,Outdoor,200.0,0.0036,-0.8858,0.921
+glcm_contrast,Cotton,Indoor,112.557,0.0001,3.2237,0.0703
+glcm_contrast,Cotton,Outdoor,200.0,0.0039,1.1698,0.8895
+glcm_contrast,Polyester,Indoor,200.0,0.0001,7.1387,0.1803
+glcm_contrast,Polyester,Outdoor,200.0,0.0031,6.45,0.9008
+canny_edge_pct,Cotton,Indoor,59.3835,0.0001,0.0178,0.0978
+canny_edge_pct,Cotton,Outdoor,200.0,0.0029,-1.6502,0.9058
+canny_edge_pct,Polyester,Indoor,200.0,0.0002,4.0631,0.1784
+canny_edge_pct,Polyester,Outdoor,200.0,0.0016,5.2789,0.9172

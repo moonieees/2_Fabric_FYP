@@ -1,0 +1,131 @@
+image_id,group_code,fabric,setting,site,sampling_session,day,sample_num,rel_path,width_px,height_px,roi_x,roi_y,roi_w,roi_h,valid_image
+C1_D10_8,C1,Cotton,Outdoor,Site 1,10,20,8,C1/C1_D10_8.jpg,1228,922,214,250,810,650,True
+C1_D11_19,C1,Cotton,Outdoor,Site 1,11,22,19,C1/C1_D11_19.jpg,1228,922,214,250,810,650,True
+C1_D12_15,C1,Cotton,Outdoor,Site 1,12,24,15,C1/C1_D12_15.jpg,1228,922,214,250,810,650,True
+C1_D13_4,C1,Cotton,Outdoor,Site 1,13,26,4,C1/C1_D13_4.jpg,1228,922,214,250,810,650,True
+C1_D14_20,C1,Cotton,Outdoor,Site 1,14,28,20,C1/C1_D14_20.jpg,1228,922,214,250,810,650,True
+C1_D15_10,C1,Cotton,Outdoor,Site 1,15,30,10,C1/C1_D15_10.jpg,1228,922,214,250,810,650,True
+C1_D1_1,C1,Cotton,Outdoor,Site 1,1,2,1,C1/C1_D1_1.jpg,1228,922,214,250,810,650,True
+C1_D2_18,C1,Cotton,Outdoor,Site 1,2,4,18,C1/C1_D2_18.jpg,1228,922,214,250,810,650,True
+C1_D3_16,C1,Cotton,Outdoor,Site 1,3,6,16,C1/C1_D3_16.jpg,1228,922,214,250,810,650,True
+C1_D4_14,C1,Cotton,Outdoor,Site 1,4,8,14,C1/C1_D4_14.jpg,1228,922,214,250,810,650,True
+C1_D5_2,C1,Cotton,Outdoor,Site 1,5,10,2,C1/C1_D5_2.jpg,1228,922,214,250,810,650,True
+C1_D6_11,C1,Cotton,Outdoor,Site 1,6,12,11,C1/C1_D6_11.jpg,1228,922,214,250,810,650,True
+C1_D7_17,C1,Cotton,Outdoor,Site 1,7,14,17,C1/C1_D7_17.jpg,1228,922,214,250,810,650,True
+C1_D8_6,C1,Cotton,Outdoor,Site 1,8,16,6,C1/C1_D8_6.jpg,1228,922,214,250,810,650,True
+C1_D9_9,C1,Cotton,Outdoor,Site 1,9,18,9,C1/C1_D9_9.jpg,1228,922,214,250,810,650,True
+C2_D10_18,C2,Cotton,Outdoor,Site 2,10,20,18,C2/C2_D10_18.jpg,1228,922,214,250,810,650,True
+C2_D11_7,C2,Cotton,Outdoor,Site 2,11,22,7,C2/C2_D11_7.jpg,1228,922,214,250,810,650,True
+C2_D12_5,C2,Cotton,Outdoor,Site 2,12,24,5,C2/C2_D12_5.jpg,1228,922,214,250,810,650,True
+C2_D13_20,C2,Cotton,Outdoor,Site 2,13,26,20,C2/C2_D13_20.jpg,1228,922,214,250,810,650,True
+C2_D14_12,C2,Cotton,Outdoor,Site 2,14,28,12,C2/C2_D14_12.jpg,1228,922,214,250,810,650,True
+C2_D15_16,C2,Cotton,Outdoor,Site 2,15,30,16,C2/C2_D15_16.jpg,1228,922,214,250,810,650,True
+C2_D1_19,C2,Cotton,Outdoor,Site 2,1,2,19,C2/C2_D1_19.jpg,1228,922,214,250,810,650,True
+C2_D2_15,C2,Cotton,Outdoor,Site 2,2,4,15,C2/C2_D2_15.jpg,1228,922,214,250,810,650,True
+C2_D3_13,C2,Cotton,Outdoor,Site 2,3,6,13,C2/C2_D3_13.jpg,1228,922,214,250,810,650,True
+C2_D4_11,C2,Cotton,Outdoor,Site 2,4,8,11,C2/C2_D4_11.jpg,1228,922,214,250,810,650,True
+C2_D5_3,C2,Cotton,Outdoor,Site 2,5,10,3,C2/C2_D5_3.jpg,1228,922,214,250,810,650,True
+C2_D6_14,C2,Cotton,Outdoor,Site 2,6,12,14,C2/C2_D6_14.jpg,1228,922,214,250,810,650,True
+C2_D7_2,C2,Cotton,Outdoor,Site 2,7,14,2,C2/C2_D7_2.jpg,1228,922,214,250,810,650,True
+C2_D8_9,C2,Cotton,Outdoor,Site 2,8,16,9,C2/C2_D8_9.jpg,1228,922,214,250,810,650,True
+C2_D9_6,C2,Cotton,Outdoor,Site 2,9,18,6,C2/C2_D9_6.jpg,1228,922,214,250,810,650,True
+C3_D10_14,C3,Cotton,Outdoor,Site 3,10,20,14,C3/C3_D10_14.jpg,1228,922,214,250,810,650,True
+C3_D11_8,C3,Cotton,Outdoor,Site 3,11,22,8,C3/C3_D11_8.jpg,1228,922,214,250,810,650,True
+C3_D12_12,C3,Cotton,Outdoor,Site 3,12,24,12,C3/C3_D12_12.jpg,1228,922,214,250,810,650,True
+C3_D13_16,C3,Cotton,Outdoor,Site 3,13,26,16,C3/C3_D13_16.jpg,1228,922,214,250,810,650,True
+C3_D14_17,C3,Cotton,Outdoor,Site 3,14,28,17,C3/C3_D14_17.jpg,1228,922,214,250,810,650,True
+C3_D15_8,C3,Cotton,Outdoor,Site 3,15,30,8,C3/C3_D15_8.jpg,1228,922,214,250,810,650,True
+C3_D1_10,C3,Cotton,Outdoor,Site 3,1,2,10,C3/C3_D1_10.jpg,1228,922,214,250,810,650,True
+C3_D2_19,C3,Cotton,Outdoor,Site 3,2,4,19,C3/C3_D2_19.jpg,1228,922,214,250,810,650,True
+C3_D3_13,C3,Cotton,Outdoor,Site 3,3,6,13,C3/C3_D3_13.jpg,1228,922,214,250,810,650,True
+C3_D4_15,C3,Cotton,Outdoor,Site 3,4,8,15,C3/C3_D4_15.jpg,1228,922,214,250,810,650,True
+C3_D5_20,C3,Cotton,Outdoor,Site 3,5,10,20,C3/C3_D5_20.jpg,1228,922,214,250,810,650,True
+C3_D6_2,C3,Cotton,Outdoor,Site 3,6,12,2,C3/C3_D6_2.jpg,1228,922,214,250,810,650,True
+C3_D7_7,C3,Cotton,Outdoor,Site 3,7,14,7,C3/C3_D7_7.jpg,1228,922,214,250,810,650,True
+C3_D8_18,C3,Cotton,Outdoor,Site 3,8,16,18,C3/C3_D8_18.jpg,1228,922,214,250,810,650,True
+C3_D9_6,C3,Cotton,Outdoor,Site 3,9,18,6,C3/C3_D9_6.jpg,1228,922,214,250,810,650,True
+CC_D0_1,CC,Cotton,Control,Control,0,0,1,CC/CC_D0_1.jpg,1228,922,214,250,810,650,True
+CC_D0_2,CC,Cotton,Control,Control,0,0,2,CC/CC_D0_2.jpg,1228,922,214,250,810,650,True
+CC_D0_3,CC,Cotton,Control,Control,0,0,3,CC/CC_D0_3.jpg,1228,922,214,250,810,650,True
+CC_D0_4,CC,Cotton,Control,Control,0,0,4,CC/CC_D0_4.jpg,1228,922,214,250,810,650,True
+CC_D0_5,CC,Cotton,Control,Control,0,0,5,CC/CC_D0_5.jpg,1228,922,214,250,810,650,True
+CI_D10_2,CI,Cotton,Indoor,Indoor,10,20,2,CI/CI_D10_2.jpg,1228,922,214,250,810,650,True
+CI_D11_1,CI,Cotton,Indoor,Indoor,11,22,1,CI/CI_D11_1.jpg,1228,922,214,250,810,650,True
+CI_D12_14,CI,Cotton,Indoor,Indoor,12,24,14,CI/CI_D12_14.jpg,1228,922,214,250,810,650,True
+CI_D13_10,CI,Cotton,Indoor,Indoor,13,26,10,CI/CI_D13_10.jpg,1228,922,214,250,810,650,True
+CI_D14_17,CI,Cotton,Indoor,Indoor,14,28,17,CI/CI_D14_17.jpg,1228,922,214,250,810,650,True
+CI_D15_20,CI,Cotton,Indoor,Indoor,15,30,20,CI/CI_D15_20.jpg,1228,922,214,250,810,650,True
+CI_D1_5,CI,Cotton,Indoor,Indoor,1,2,5,CI/CI_D1_5.jpg,1228,922,214,250,810,650,True
+CI_D2_6,CI,Cotton,Indoor,Indoor,2,4,6,CI/CI_D2_6.jpg,1228,922,214,250,810,650,True
+CI_D3_9,CI,Cotton,Indoor,Indoor,3,6,9,CI/CI_D3_9.jpg,1228,922,214,250,810,650,True
+CI_D4_3,CI,Cotton,Indoor,Indoor,4,8,3,CI/CI_D4_3.jpg,1228,922,214,250,810,650,True
+CI_D5_16,CI,Cotton,Indoor,Indoor,5,10,16,CI/CI_D5_16.jpg,1228,922,214,250,810,650,True
+CI_D6_8,CI,Cotton,Indoor,Indoor,6,12,8,CI/CI_D6_8.jpg,1228,922,214,250,810,650,True
+CI_D7_19,CI,Cotton,Indoor,Indoor,7,14,19,CI/CI_D7_19.jpg,1228,922,214,250,810,650,True
+CI_D8_7,CI,Cotton,Indoor,Indoor,8,16,7,CI/CI_D8_7.jpg,1228,922,214,250,810,650,True
+CI_D9_15,CI,Cotton,Indoor,Indoor,9,18,15,CI/CI_D9_15.jpg,1228,922,214,250,810,650,True
+CP_D0_1,CP,Polyester,Control,Control,0,0,1,CP/CP_D0_1.jpg,1228,922,214,250,810,650,True
+CP_D0_2,CP,Polyester,Control,Control,0,0,2,CP/CP_D0_2.jpg,1228,922,214,250,810,650,True
+CP_D0_3,CP,Polyester,Control,Control,0,0,3,CP/CP_D0_3.jpg,1228,922,214,250,810,650,True
+CP_D0_4,CP,Polyester,Control,Control,0,0,4,CP/CP_D0_4.jpg,1228,922,214,250,810,650,True
+CP_D0_5,CP,Polyester,Control,Control,0,0,5,CP/CP_D0_5.jpg,1228,922,214,250,810,650,True
+P1_D10_5,P1,Polyester,Outdoor,Site 1,10,20,5,P1/P1_D10_5.jpg,1228,922,214,250,810,650,True
+P1_D11_12,P1,Polyester,Outdoor,Site 1,11,22,12,P1/P1_D11_12.jpg,1228,922,214,250,810,650,True
+P1_D12_1,P1,Polyester,Outdoor,Site 1,12,24,1,P1/P1_D12_1.jpg,1228,922,214,250,810,650,True
+P1_D13_11,P1,Polyester,Outdoor,Site 1,13,26,11,P1/P1_D13_11.jpg,1228,922,214,250,810,650,True
+P1_D14_16,P1,Polyester,Outdoor,Site 1,14,28,16,P1/P1_D14_16.jpg,1228,922,214,250,810,650,True
+P1_D15_10,P1,Polyester,Outdoor,Site 1,15,30,10,P1/P1_D15_10.jpg,1228,922,214,250,810,650,True
+P1_D1_2,P1,Polyester,Outdoor,Site 1,1,2,2,P1/P1_D1_2.jpg,1228,922,214,250,810,650,True
+P1_D2_6,P1,Polyester,Outdoor,Site 1,2,4,6,P1/P1_D2_6.jpg,1228,922,214,250,810,650,True
+P1_D3_9,P1,Polyester,Outdoor,Site 1,3,6,9,P1/P1_D3_9.jpg,1228,922,214,250,810,650,True
+P1_D4_19,P1,Polyester,Outdoor,Site 1,4,8,19,P1/P1_D4_19.jpg,1228,922,214,250,810,650,True
+P1_D5_4,P1,Polyester,Outdoor,Site 1,5,10,4,P1/P1_D5_4.jpg,1228,922,214,250,810,650,True
+P1_D6_15,P1,Polyester,Outdoor,Site 1,6,12,15,P1/P1_D6_15.jpg,1228,922,214,250,810,650,True
+P1_D7_8,P1,Polyester,Outdoor,Site 1,7,14,8,P1/P1_D7_8.jpg,1228,922,214,250,810,650,True
+P1_D8_7,P1,Polyester,Outdoor,Site 1,8,16,7,P1/P1_D8_7.jpg,1228,922,214,250,810,650,True
+P1_D9_18,P1,Polyester,Outdoor,Site 1,9,18,18,P1/P1_D9_18.jpg,1228,922,214,250,810,650,True
+P2_D10_8,P2,Polyester,Outdoor,Site 2,10,20,8,P2/P2_D10_8.jpg,1228,922,214,250,810,650,True
+P2_D11_19,P2,Polyester,Outdoor,Site 2,11,22,19,P2/P2_D11_19.jpg,1228,922,214,250,810,650,True
+P2_D12_10,P2,Polyester,Outdoor,Site 2,12,24,10,P2/P2_D12_10.jpg,1228,922,214,250,810,650,True
+P2_D13_5,P2,Polyester,Outdoor,Site 2,13,26,5,P2/P2_D13_5.jpg,1228,922,214,250,810,650,True
+P2_D14_6,P2,Polyester,Outdoor,Site 2,14,28,6,P2/P2_D14_6.jpg,1228,922,214,250,810,650,True
+P2_D15_16,P2,Polyester,Outdoor,Site 2,15,30,16,P2/P2_D15_16.jpg,1228,922,214,250,810,650,True
+P2_D1_15,P2,Polyester,Outdoor,Site 2,1,2,15,P2/P2_D1_15.jpg,1228,922,214,250,810,650,True
+P2_D2_20,P2,Polyester,Outdoor,Site 2,2,4,20,P2/P2_D2_20.jpg,1228,922,214,250,810,650,True
+P2_D3_18,P2,Polyester,Outdoor,Site 2,3,6,18,P2/P2_D3_18.jpg,1228,922,214,250,810,650,True
+P2_D4_1,P2,Polyester,Outdoor,Site 2,4,8,1,P2/P2_D4_1.jpg,1228,922,214,250,810,650,True
+P2_D5_11,P2,Polyester,Outdoor,Site 2,5,10,11,P2/P2_D5_11.jpg,1228,922,214,250,810,650,True
+P2_D6_9,P2,Polyester,Outdoor,Site 2,6,12,9,P2/P2_D6_9.jpg,1228,922,214,250,810,650,True
+P2_D7_7,P2,Polyester,Outdoor,Site 2,7,14,7,P2/P2_D7_7.jpg,1228,922,214,250,810,650,True
+P2_D8_17,P2,Polyester,Outdoor,Site 2,8,16,17,P2/P2_D8_17.jpg,1228,922,214,250,810,650,True
+P2_D9_12,P2,Polyester,Outdoor,Site 2,9,18,12,P2/P2_D9_12.jpg,1228,922,214,250,810,650,True
+P3_D10_20,P3,Polyester,Outdoor,Site 3,10,20,20,P3/P3_D10_20.jpg,1228,922,214,250,810,650,True
+P3_D11_14,P3,Polyester,Outdoor,Site 3,11,22,14,P3/P3_D11_14.jpg,1228,922,214,250,810,650,True
+P3_D12_5,P3,Polyester,Outdoor,Site 3,12,24,5,P3/P3_D12_5.jpg,1228,922,214,250,810,650,True
+P3_D13_18,P3,Polyester,Outdoor,Site 3,13,26,18,P3/P3_D13_18.jpg,1228,922,214,250,810,650,True
+P3_D14_11,P3,Polyester,Outdoor,Site 3,14,28,11,P3/P3_D14_11.jpg,1228,922,214,250,810,650,True
+P3_D15_15,P3,Polyester,Outdoor,Site 3,15,30,15,P3/P3_D15_15.jpg,1228,922,214,250,810,650,True
+P3_D1_1,P3,Polyester,Outdoor,Site 3,1,2,1,P3/P3_D1_1.jpg,1228,922,214,250,810,650,True
+P3_D2_9,P3,Polyester,Outdoor,Site 3,2,4,9,P3/P3_D2_9.jpg,1228,922,214,250,810,650,True
+P3_D3_7,P3,Polyester,Outdoor,Site 3,3,6,7,P3/P3_D3_7.jpg,1228,922,214,250,810,650,True
+P3_D4_8,P3,Polyester,Outdoor,Site 3,4,8,8,P3/P3_D4_8.jpg,1228,922,214,250,810,650,True
+P3_D5_6,P3,Polyester,Outdoor,Site 3,5,10,6,P3/P3_D5_6.jpg,1228,922,214,250,810,650,True
+P3_D6_16,P3,Polyester,Outdoor,Site 3,6,12,16,P3/P3_D6_16.jpg,1228,922,214,250,810,650,True
+P3_D7_19,P3,Polyester,Outdoor,Site 3,7,14,19,P3/P3_D7_19.jpg,1228,922,214,250,810,650,True
+P3_D8_17,P3,Polyester,Outdoor,Site 3,8,16,17,P3/P3_D8_17.jpg,1228,922,214,250,810,650,True
+P3_D9_10,P3,Polyester,Outdoor,Site 3,9,18,10,P3/P3_D9_10.jpg,1228,922,214,250,810,650,True
+PI_D10_17,PI,Polyester,Indoor,Indoor,10,20,17,PI/PI_D10_17.jpg,1228,922,214,250,810,650,True
+PI_D11_18,PI,Polyester,Indoor,Indoor,11,22,18,PI/PI_D11_18.jpg,1228,922,214,250,810,650,True
+PI_D12_6,PI,Polyester,Indoor,Indoor,12,24,6,PI/PI_D12_6.jpg,1228,922,214,250,810,650,True
+PI_D13_14,PI,Polyester,Indoor,Indoor,13,26,14,PI/PI_D13_14.jpg,1228,922,214,250,810,650,True
+PI_D14_15,PI,Polyester,Indoor,Indoor,14,28,15,PI/PI_D14_15.jpg,1228,922,214,250,810,650,True
+PI_D15_3,PI,Polyester,Indoor,Indoor,15,30,3,PI/PI_D15_3.jpg,1228,922,214,250,810,650,True
+PI_D1_8,PI,Polyester,Indoor,Indoor,1,2,8,PI/PI_D1_8.jpg,1228,922,214,250,810,650,True
+PI_D2_19,PI,Polyester,Indoor,Indoor,2,4,19,PI/PI_D2_19.jpg,1228,922,214,250,810,650,True
+PI_D3_11,PI,Polyester,Indoor,Indoor,3,6,11,PI/PI_D3_11.jpg,1228,922,214,250,810,650,True
+PI_D4_16,PI,Polyester,Indoor,Indoor,4,8,16,PI/PI_D4_16.jpg,1228,922,214,250,810,650,True
+PI_D5_12,PI,Polyester,Indoor,Indoor,5,10,12,PI/PI_D5_12.jpg,1228,922,214,250,810,650,True
+PI_D6_20,PI,Polyester,Indoor,Indoor,6,12,20,PI/PI_D6_20.jpg,1228,922,214,250,810,650,True
+PI_D7_13,PI,Polyester,Indoor,Indoor,7,14,13,PI/PI_D7_13.jpg,1228,922,214,250,810,650,True
+PI_D8_1,PI,Polyester,Indoor,Indoor,8,16,1,PI/PI_D8_1.jpg,1228,922,214,250,810,650,True
+PI_D9_10,PI,Polyester,Indoor,Indoor,9,18,10,PI/PI_D9_10.jpg,1228,922,214,250,810,650,True

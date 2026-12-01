@@ -1,0 +1,10 @@
+feature,kruskal_H,kruskal_p,significant_005
+delta_E,65.6489,0.0,True
+delta_L,8.0571,0.153118,False
+delta_b,63.6886,0.0,True
+hsv_S_pct,66.0488,0.0,True
+glcm_contrast,63.9296,0.0,True
+glcm_homogeneity,60.8135,0.0,True
+glcm_energy,61.4066,0.0,True
+lbp_entropy,72.0321,0.0,True
+canny_edge_pct,63.6584,0.0,True
